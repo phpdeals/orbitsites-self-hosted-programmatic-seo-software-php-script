@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/orbitsites-self-hosted-programmatic-seo-software-php-script/sitemap.xml
